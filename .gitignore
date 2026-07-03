@@ -1,3 +1,7 @@
 node_modules/
+.terraform/
 dist/
+cdktf.out/
+*.tfstate
+*.tfstate.backup
 .env

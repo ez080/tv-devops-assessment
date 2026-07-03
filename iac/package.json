@@ -1,0 +1,20 @@
+{
+  "name": "tv-devops-iac",
+  "version": "1.0.0",
+  "main": "main.ts",
+  "scripts": {
+    "get": "cdktf get",
+    "synth": "cdktf synth",
+    "deploy": "cdktf deploy",
+    "destroy": "cdktf destroy"
+  },
+  "dependencies": {
+    "cdktf": "^0.20.11",
+    "constructs": "^10.3.0",
+    "@cdktf/provider-aws": "^19.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3",
+    "ts-node": "^10.9.2"
+  }
+}
